@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Castillo;David A.;;;
+FN:David A. Castillo
+ORG:Alfa Laval Inc.
+TITLE:Field Service Engineer
+TEL;TYPE=CELL:+13469248552
+EMAIL:davidaugusto.castillo@alfalaval.com
+URL;TYPE=WORK:https://www.alfalaval.com
+END:VCARD

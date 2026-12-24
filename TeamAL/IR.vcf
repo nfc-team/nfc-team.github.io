@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Roa;Ivan A.;;;
+FN:Ivan A. Roa
+ORG:Alfa Laval Inc.
+TITLE:Field Service Engineer
+TEL;TYPE=CELL:+15599388300
+EMAIL:Ivan.Roa@alfalaval.com
+URL;TYPE=WORK:https://www.alfalaval.com
+END:VCARD
